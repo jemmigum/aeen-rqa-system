@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+export const dynamic = "force-dynamic";
+
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import {
   AlertTriangle,
@@ -555,7 +557,7 @@ function normalizeDeskView(value: string | null): PaymentDeskView {
   return "all";
 }
 
-export default function AdminPaymentsPage() {
+function AdminPaymentsPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const importFileInputRef = useRef<HTMLInputElement | null>(null);
@@ -2494,5 +2496,20 @@ export default function AdminPaymentsPage() {
         ) : null}
       </div>
     </DashboardShell>
+  );
+}
+
+export default function AdminPaymentsPage() {
+  return (
+    <Suspense
+      fallback={
+        <DashboardShell>
+          <Topbar title="Payments" subtitle="Memuat histori pembayaran admin." />
+          <LoadingState title="Memuat halaman pembayaran" />
+        </DashboardShell>
+      }
+    >
+      <AdminPaymentsPageContent />
+    </Suspense>
   );
 }

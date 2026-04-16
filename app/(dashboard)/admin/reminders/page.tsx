@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+export const dynamic = "force-dynamic";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import {
@@ -176,7 +177,7 @@ function reminderMatchesStudentContext(
   return matchesFullName && matchesProgram;
 }
 
-export default function ReminderCenterPage() {
+function ReminderCenterPageContent() {
   const searchParams = useSearchParams();
 
   const studentIdFromQuery = searchParams.get("studentId") || "";
@@ -1166,3 +1167,22 @@ export default function ReminderCenterPage() {
     </DashboardShell>
   );
 }
+
+export default function ReminderCenterPage() {
+  return (
+    <Suspense
+      fallback={
+        <DashboardShell>
+          <Topbar
+            title="Reminder Center"
+            subtitle="Memuat antrean reminder admin."
+          />
+          <LoadingState title="Memuat reminder center" />
+        </DashboardShell>
+      }
+    >
+      <ReminderCenterPageContent />
+    </Suspense>
+  );
+}
+
