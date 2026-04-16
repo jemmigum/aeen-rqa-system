@@ -1,26 +1,166 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f7fb;
+  --foreground: #0f172a;
+
+  --card: rgba(255, 255, 255, 0.92);
+  --card-2: #ffffff;
+  --muted: #eef4f8;
+  --muted-2: #f8fbfd;
+  --muted-foreground: #64748b;
+
+  --border: rgba(148, 163, 184, 0.22);
+  --border-strong: rgba(100, 116, 139, 0.28);
+
+  --brand-primary: #25869a;
+  --brand-primary-strong: #1c6675;
+  --brand-primary-soft: rgba(37, 134, 154, 0.12);
+
+  --brand-accent: #fbad3f;
+  --brand-accent-soft: rgba(251, 173, 63, 0.16);
+
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #0ea5e9;
+
+  --shadow-soft: 0 14px 32px rgba(15, 23, 42, 0.055);
+  --shadow-card: 0 20px 44px rgba(15, 23, 42, 0.075);
+  --shadow-brand: 0 26px 64px rgba(37, 134, 154, 0.14);
+
+  --radius-xl: 24px;
+  --radius-2xl: 30px;
+  --radius-3xl: 36px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  margin: 0;
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(37, 134, 154, 0.16), transparent 24%),
+    radial-gradient(circle at top right, rgba(251, 173, 63, 0.1), transparent 20%),
+    linear-gradient(180deg, #f8fbfd 0%, #f3f7fb 42%, #eef4f8 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(37, 134, 154, 0.18);
+  color: var(--foreground);
+}
+
+.aeen-grid-bg {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.aeen-glass {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px);
+}
+
+.aeen-brand-panel {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(246, 251, 252, 0.95)),
+    radial-gradient(circle at top left, rgba(37, 134, 154, 0.16), transparent 42%);
+}
+
+.aeen-premium-border {
+  border: 1px solid rgba(37, 134, 154, 0.16);
+}
+
+.aeen-page-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+.aeen-page-shell::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 16% 0%, rgba(37, 134, 154, 0.1), transparent 24%),
+    radial-gradient(circle at 84% 8%, rgba(251, 173, 63, 0.08), transparent 18%),
+    radial-gradient(circle at 50% 100%, rgba(148, 163, 184, 0.08), transparent 22%);
+  z-index: -1;
+}
+
+.aeen-hero-surface {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(246, 251, 252, 0.92)),
+    radial-gradient(circle at top left, rgba(37, 134, 154, 0.14), transparent 34%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(18px);
+}
+
+.aeen-sidebar-surface {
+  background:
+    linear-gradient(180deg, rgba(9, 25, 39, 0.96), rgba(15, 23, 42, 0.98)),
+    radial-gradient(circle at top left, rgba(37, 134, 154, 0.24), transparent 36%);
+  color: white;
+}
+
+.aeen-dashboard-card {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(250, 252, 253, 0.96));
+  box-shadow: var(--shadow-card);
+}
+
+.aeen-card-soft {
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  background: rgba(255, 255, 255, 0.84);
+  box-shadow: var(--shadow-soft);
+}
+
+.aeen-gradient-brand {
+  background:
+    linear-gradient(135deg, var(--brand-primary), #2fa6ba);
+  color: white;
+}
+
+.aeen-gradient-accent {
+  background:
+    linear-gradient(135deg, rgba(251, 173, 63, 0.18), rgba(255, 255, 255, 0.92));
+}
+
+.aeen-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(148, 163, 184, 0),
+    rgba(148, 163, 184, 0.28),
+    rgba(148, 163, 184, 0)
+  );
+}
+
+@media (max-width: 1024px) {
+  .aeen-grid-bg {
+    background-size: 20px 20px;
+  }
 }

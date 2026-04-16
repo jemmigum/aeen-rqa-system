@@ -3,15 +3,32 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "firestore:check": "node tools/firestore/check_firestore.cjs",
+    "firestore:bootstrap": "node tools/firestore/bootstrap_structure.cjs",
+    "firestore:bootstrap-session": "node tools/firestore/bootstrap_session_engine.cjs",
+    "firestore:seed-session-demo": "node tools/firestore/seed_session_reports_demo.cjs",
+    "firestore:bootstrap-heatmap": "node tools/firestore/bootstrap_heatmap_engine.cjs",
+    "students:preview": "node tools/firestore/preview_students_from_sheet.cjs",
+    "students:import": "node tools/firestore/import_students_from_sheet.cjs"
   },
   "dependencies": {
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-select": "^2.2.6",
+    "apexcharts": "^5.10.5",
+    "clsx": "^2.1.1",
+    "firebase": "^11.10.0",
+    "firebase-admin": "^12.7.0",
+    "lucide-react": "^0.577.0",
     "next": "16.2.0",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-apexcharts": "^2.1.0",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "^3.5.0",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
@@ -20,6 +37,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.0",
+    "lightningcss": "^1.32.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }

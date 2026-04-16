@@ -1,0 +1,8 @@
+app/api/honor/settings/route.ts(75,7): error TS2353: Object literal may only specify known properties, and 'payoutNotes' does not exist in type 'Partial<HonorConfig>'.
+lib/modules/automation/automation-runner.ts(160,3): error TS2322: Type '{ id: string; ruleId: string; ruleType: AutomationRuleType; targetType: "student"; targetId: string; targetName: string; payload: { studentId: string; classId: string; className: string; riskLevel: "low" | ... 1 more ... | "high"; overdueInvoiceCount: number | undefined; outstandingAmount: number | undefined; critic...' is not assignable to type 'AutomationQueueItem[]'.
+  Type '{ id: string; ruleId: string; ruleType: AutomationRuleType; targetType: "student"; targetId: string; targetName: string; payload: { studentId: string; classId: string; className: string; riskLevel: "low" | ... 1 more ... | "high"; overdueInvoiceCount: number | undefined; outstandingAmount: number | undefined; critic...' is not assignable to type 'AutomationQueueItem'.
+    Types of property 'priority' are incompatible.
+      Type '"low" | "medium" | "high" | undefined' is not assignable to type 'AutomationPriority'.
+        Type 'undefined' is not assignable to type 'AutomationPriority'.
+lib/modules/automation/automation-runner.ts(161,26): error TS2367: This comparison appears to be unintentional because the types '"low" | "medium" | "high" | undefined' and '"critical"' have no overlap.
+lib/modules/honor/honor-repository.ts(424,43): error TS2345: Argument of type '{ requestId: string; teacherId: string; teacherName: string; totalUnits: number; totalAmount: number; currency: string; paidAt: string; note: string | null; }' is not assignable to parameter of type 'string'.

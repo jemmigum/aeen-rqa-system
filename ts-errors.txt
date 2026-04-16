@@ -1,0 +1,43 @@
+.next/dev/types/validator.ts(386,39): error TS2307: Cannot find module '../../../app/(dashboard)/siswa/payments/page.js' or its corresponding type declarations.
+.next/dev/types/validator.ts(485,39): error TS2307: Cannot find module '../../../app/api/admin/engine/scheduler/run/route.js' or its corresponding type declarations.
+.next/dev/types/validator.ts(494,39): error TS2307: Cannot find module '../../../app/api/admin/reminder-settings/route.js' or its corresponding type declarations.
+app/(dashboard)/guru/honor/page.tsx(175,19): error TS18047: 'data' is possibly 'null'.
+app/(dashboard)/guru/honor/page.tsx(268,18): error TS18047: 'data' is possibly 'null'.
+app/(dashboard)/guru/honor/page.tsx(280,76): error TS18047: 'data' is possibly 'null'.
+app/(dashboard)/guru/honor/page.tsx(303,18): error TS18047: 'data' is possibly 'null'.
+app/(dashboard)/guru/honor/page.tsx(304,19): error TS18047: 'data' is possibly 'null'.
+app/api/admin/engine/reminder/build/route.ts(3,30): error TS7016: Could not find a declaration file for module 'uuid'. '/Users/mac/aeen-rqa-system/node_modules/uuid/dist/esm-browser/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/uuid` if it exists or add a new declaration (.d.ts) file containing `declare module 'uuid';`
+app/api/admin/scheduler/generate/route.ts(16,25): error TS2339: Property 'length' does not exist on type '{ items: GeneratedScheduledSession[]; scheduler: SchedulerSettings; }'.
+app/api/honor/settings/route.ts(74,7): error TS2353: Object literal may only specify known properties, and 'unitRate' does not exist in type 'Partial<HonorConfig>'.
+components/admin/automation/automation-rule-card.tsx(186,21): error TS2322: Type '"default" | "secondary"' is not assignable to type 'ButtonVariant | undefined'.
+  Type '"default"' is not assignable to type 'ButtonVariant | undefined'.
+lib/firebase/test.ts(5,45): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(firestore: Firestore, path: string, ...pathSegments: string[]): CollectionReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'Firestore | null' is not assignable to parameter of type 'Firestore'.
+      Type 'null' is not assignable to type 'Firestore'.
+  Overload 2 of 3, '(reference: CollectionReference<unknown, DocumentData>, path: string, ...pathSegments: string[]): CollectionReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'Firestore | null' is not assignable to parameter of type 'CollectionReference<unknown, DocumentData>'.
+      Type 'null' is not assignable to type 'CollectionReference<unknown, DocumentData>'.
+  Overload 3 of 3, '(reference: DocumentReference<unknown, DocumentData>, path: string, ...pathSegments: string[]): CollectionReference<DocumentData, DocumentData>', gave the following error.
+    Argument of type 'Firestore | null' is not assignable to parameter of type 'DocumentReference<unknown, DocumentData>'.
+      Type 'null' is not assignable to type 'DocumentReference<unknown, DocumentData>'.
+lib/modules/automation/automation-runner.ts(161,34): error TS2339: Property 'priority' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/automation/automation-runner.ts(161,69): error TS2339: Property 'priority' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/automation/automation-runner.ts(174,38): error TS2339: Property 'overdueInvoiceCount' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/automation/automation-runner.ts(175,36): error TS2339: Property 'outstandingAmount' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/automation/automation-runner.ts(176,40): error TS2339: Property 'criticalReminderCount' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/automation/automation-runner.ts(178,25): error TS2339: Property 'priority' does not exist on type 'StudentAtRiskDecisionItem'.
+lib/modules/honor/honor-repository.ts(137,16): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(146,22): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(179,18): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(187,22): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(241,38): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(242,22): error TS2339: Property 'unitRate' does not exist on type 'HonorConfig'.
+lib/modules/honor/honor-repository.ts(424,33): error TS2345: Argument of type 'string' is not assignable to parameter of type 'Omit<HonorPayoutRecord, "createdAt" | "updatedAt" | "id" | "tenantId">'.
+lib/modules/murajaah/murajaah-repository.ts(45,3): error TS2322: Type 'MurajaahHeatmapBundle' is not assignable to type 'StudentMurajaahHeatmapBundle'.
+  Types of property 'cells' are incompatible.
+    Type 'MurajaahHeatmapCellRecord[]' is not assignable to type 'MurajaahHeatmapCell[]'.
+      Type 'MurajaahHeatmapCellRecord' is missing the following properties from type 'MurajaahHeatmapCell': totalLogs, lastReviewedAt, masteryLevel
+lib/modules/scheduler/scheduler-engine.ts(2,28): error TS7016: Could not find a declaration file for module 'uuid'. '/Users/mac/aeen-rqa-system/node_modules/uuid/dist/esm-browser/index.js' implicitly has an 'any' type.
+  Try `npm i --save-dev @types/uuid` if it exists or add a new declaration (.d.ts) file containing `declare module 'uuid';`
