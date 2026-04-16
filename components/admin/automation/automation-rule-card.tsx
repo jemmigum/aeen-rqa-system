@@ -183,7 +183,7 @@ export function AutomationRuleCard({
                 <div className="mt-4 flex flex-wrap gap-2">
                   <Button
                     type="button"
-                    variant={item.isEnabled ? "secondary" : "primary"}
+                    variant={item.isEnabled ? "secondary" : "default"}
                     disabled={updatingRuleId === item.id}
                     onClick={() => onToggle?.(item)}
                   >
